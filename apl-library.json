@@ -1,0 +1,20 @@
+{
+  "name": "skhep_testdata",
+  "package": "scikit-hep-testdata",
+  "version": "1.0.0",
+  "title": "مكتبة skhep_testdata للغة APL",
+  "description": "مكتبة skhep_testdata للغة APL. كلمات عربية للغة APL تلف حزمة skhep_testdata.",
+  "entry": "skhep_testdata_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scikit-hep-testdata"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "skhep_testdata"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-skhep_testdata"
+}
