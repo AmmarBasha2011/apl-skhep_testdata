@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة skhep_testdata للغة APL
 
 مكتبة skhep_testdata للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skhep_testdata`.
